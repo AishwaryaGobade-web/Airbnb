@@ -1,0 +1,95 @@
+
+
+#Listing form{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: start;
+    justify-content:center ;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+#Listing {
+    width: 100%;
+    min-height: 100vh;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    padding: 40px;       
+    overflow-y: auto;     
+}
+#listingtitle {
+    font-size: 40px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 30px;
+    text-align: center;
+    display: block;
+}
+
+
+
+#Listing .list{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+
+}
+#Listing .list label{
+    font-size: 20px;
+    font-weight: 300;
+    color: black;
+}
+#Listing .list input{
+    width: 90%;
+    padding: 3px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 15px;
+    font-weight: 300;
+    color: black;
+    border: 1px solid rgb(59, 57, 57);
+}
+#listingbtn{
+      padding: 10px 40px 10px 40px;
+    background-color: rgb(227, 23, 23);
+    color: white;
+    font-size: 18px;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: none;
+    transition: all 0.2s;
+    -webkit-transition: all 0.2s;
+    -moz-transition: all 0.2s;
+    -ms-transition: all 0.2s;
+    -o-transition: all 0.2s;
+    cursor: pointer;
+    margin-top: 40px;
+}
+#Listing svg{
+    width: 20px;
+    height: 20px;
+    color: white;
+}
+#Listing .list textarea{
+     width: 90%;
+    padding: 3px;
+    box-sizing: border-box;
+    outline: none;
+    font-size: 15px;
+    font-weight: 300;
+    color: black;
+    border: 1px solid rgb(59, 57, 57);
+}
